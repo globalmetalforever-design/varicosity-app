@@ -7,64 +7,129 @@
   <title>Varicosity — Awareness &amp; Recovery Guide</title>
   <link rel="icon" type="image/png" href="icon-192.png">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-banner {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 28px 32px;
+      background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      max-width: 1100px;
+      margin: 24px auto;
+      box-sizing: border-box;
+    }
+    .hero-logo {
+      width: 96px;
+      height: 96px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      object-fit: cover;
+      background: #ffffff;
+      padding: 4px;
+    }
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      flex: 1;
+    }
+    .hero-title {
+      margin: 0;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .hero-subtitle {
+      margin: 0 0 6px 0;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+    }
+    .btn-risk {
+      display: inline-block;
+      background: #ffffff;
+      color: #1e293b;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-risk:hover {
+      background: #f1f5f9;
+      transform: translateY(-1px);
+    }
+    .nav-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      max-width: 1100px;
+      margin: 16px auto 32px auto;
+      padding: 0 8px;
+      box-sizing: border-box;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    .nav-btn:hover {
+      background: #f8fafc;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    @media (max-width: 640px) {
+      .hero-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 16px;
+      }
+      .hero-logo {
+        width: 76px;
+        height: 76px;
+      }
+      .hero-title {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <header class="hero">
-    <img src="icon-512.png" alt="Varicosity logo" class="logo">
-    <h1>Understanding Varicose Veins Starts With Awareness</h1>
-    <p class="subtitle">
-      Practical patient education, early symptom awareness, and a real-world recovery journey from diagnosis to full healing.
-    </p>
-    <a class="btn primary-btn" href="risk-q1.html">Start Risk Assessment</a>
+  <header class="hero-banner">
+    <img src="icon-512.png" alt="Varicosity logo" class="hero-logo">
+    <div class="hero-content">
+      <h1 class="hero-title">Understanding Varicose Veins Starts With Awareness</h1>
+      <p class="hero-subtitle">
+        Practical patient education, early symptom awareness, and a real-world recovery journey from diagnosis to full healing.
+      </p>
+      <a class="btn-risk" href="risk-q1.html">Start Risk Assessment</a>
+    </div>
   </header>
 
-  <main class="grid">
-
-    <a class="card" href="learn.html">
-      <h2>Learn</h2>
-      <p>
-        How venous valves work, why blood pools in the legs, and what stages of varicose vein progression look like.
-      </p>
-    </a>
-
-    <a class="card" href="prevention.html">
-      <h2>Prevention</h2>
-      <p>
-        Everyday habits, leg elevation, movement, and compression care to support healthy circulation.
-      </p>
-    </a>
-
-    <a class="card" href="doctor-notes.html">
-      <h2>Doctor Notes</h2>
-      <p>
-        Key questions to ask a vascular specialist, Doppler scan basics, and treatment options to discuss.
-      </p>
-    </a>
-
-    <a class="card" href="founder-note.html">
-      <h2>Founder Story</h2>
-      <p>
-        My four-month recovery interview—from Stage 4 diagnosis and laser surgery to NPWT, skin grafting, and progress photos.
-      </p>
-    </a>
-
-    <a class="card" href="videos.html">
-      <h2>Videos</h2>
-      <p>
-        Curated video guides to help you explore varicose veins, treatments, and recovery topics.
-      </p>
-    </a>
-
-    <a class="card" href="privacy-policy.html">
-      <h2>Privacy Policy</h2>
-      <p>
-        How this educational site handles your visit and ensures your privacy without tracking or commercial ads.
-      </p>
-    </a>
-
-  </main>
+  <nav class="nav-buttons" aria-label="Main sections">
+    <a class="nav-btn" href="learn.html">Learn</a>
+    <a class="nav-btn" href="prevention.html">Prevention</a>
+    <a class="nav-btn" href="founder-note.html">Founder Story</a>
+    <a class="nav-btn" href="videos.html">Videos</a>
+    <a class="nav-btn" href="privacy-policy.html">Privacy Policy</a>
+  </nav>
 
   <footer class="footer">
     <p>
